@@ -9,9 +9,9 @@ A flexible framework for in-depth modelling of an economic sector when the feedb
 Solve a spatial partial-equilibrium model of an economic sector consisting of an
 arbitrary set of products, regions and transformation processes, with partial substitution in transformation, trade and demand.
 
-[![](https://img.shields.io/badge/docs-dev-blue.svg)](https://sylvaticus.github.io/Markets.jl/dev/)
-[![Build status (Github Actions)](https://github.com/sylvaticus/Markets.jl/workflows/CI/badge.svg)](https://github.com/sylvaticus/Markets.jl/actions)
-[![codecov.io](http://codecov.io/github/sylvaticus/Markets.jl/coverage.svg?branch=main)](http://codecov.io/github/sylvaticus/Markets.jl?branch=main)
+[![](https://img.shields.io/badge/docs-dev-blue.svg)](https://forestmod.github.io/Markets.jl/dev/)
+[![Build status (Github Actions)](https://github.com/forestmod/Markets.jl/workflows/CI/badge.svg)](https://github.com/forestmod/Markets.jl/actions)
+[![codecov.io](http://codecov.io/github/forestmod/Markets.jl/coverage.svg?branch=main)](http://codecov.io/github/forestmod/Markets.jl?branch=main)
 
 > [!WARNING]
 > **Pre-release: under active development and validation**
@@ -50,7 +50,7 @@ transformation, one trade route. The **Pasture** has the cows, the **City** has
 the people, and milk is either drunk or turned into cheese.
 
 ```julia
-using Pkg; Pkg.add(url = "https://github.com/sylvaticus/Markets.jl")
+using Pkg; Pkg.add(url = "https://github.com/forestmod/Markets.jl")
 using Markets, DataFrames
 
 economy = MarketData(
@@ -94,14 +94,14 @@ covers exactly its milk plus the making (10 × 400.855 + 1300 = 5308.55), and
 each price gap between the regions is exactly the freight (5353.55 − 5308.55 =
 45).
 
-Walked through step by step in [Two regions and a dairy](https://sylvaticus.github.io/Markets.jl/dev/generated/minimal_market/);
-the same machinery at full size — eight regions, eleven products, a storm — is in [Forest sector economics](https://sylvaticus.github.io/Markets.jl/dev/generated/forest_market/).
+Walked through step by step in [Two regions and a dairy](https://forestmod.github.io/Markets.jl/dev/generated/minimal_market/);
+the same machinery at full size — eight regions, eleven products, a storm — is in [Forest sector economics](https://forestmod.github.io/Markets.jl/dev/generated/forest_market/).
 Both pages are generated from runnable scripts with Literate.jl, so every number
 on them is the solver's own output.
 
 ## Documentation
 
-The [documentation](https://sylvaticus.github.io/Markets.jl/dev/) has five
+The [documentation](https://forestmod.github.io/Markets.jl/dev/) has five
 parts: *Using the module*, two worked *Examples*, *Modelling choices*,
 *Code implementation* (with the API reference), and *References*.
 
